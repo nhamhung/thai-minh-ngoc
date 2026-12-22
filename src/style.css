@@ -175,7 +175,8 @@ h3 { font-size: clamp(1.45rem, 1.8vw, 1.75rem); letter-spacing: -.025em; }
   section[id] { scroll-margin-top: 7.5rem; }
   .wrap { width: calc(100% - 2rem); }
   .header-inner { display: block; padding-block: .55rem .15rem; }
-  nav { gap: 1.05rem; overflow-x: auto; scrollbar-width: thin; }
+  nav { flex-wrap: wrap; gap: 0 .8rem; }
+  nav a { padding-block: .35rem; font-size: .8rem; }
   .hero, .about-grid, .research-grid, .experience-grid, .project-grid { grid-template-columns: 1fr; }
   .hero { padding-block: 2.6rem 3rem; }
   .portrait-frame { width: min(100%, 22rem); justify-self: center; }
