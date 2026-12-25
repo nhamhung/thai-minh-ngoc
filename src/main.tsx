@@ -2,7 +2,7 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { FiArrowDown, FiArrowUp, FiArrowUpRight } from "react-icons/fi";
 import portrait from "./assets/portrait.webp";
-import { internships, navigation, projects, publications } from "./portfolio";
+import { workExperience, navigation, projects, publications } from "./portfolio";
 import { getEnabledSectionIds, useActiveSection } from "./utils/scroll";
 import "./style.css";
 
@@ -28,13 +28,13 @@ function App() {
       <main id="main">
         <section className="wrap hero" id="home" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <p className="kicker">Student portfolio</p>
+            <p className="kicker">VinUniversity · College of Arts and Sciences</p>
             <h1 id="hero-title">Thai Minh <em>Ngoc</em></h1>
-            <p className="hero-interest">Economics, finance, and community work</p>
-            <p className="hero-intro">My work spans research on Vietnam’s private sector, fundraising for clean-water projects, and sharing Vietnamese culture with audiences abroad.</p>
+            <p className="hero-interest">Student leadership and community fundraising</p>
+            <p className="hero-intro">I’m a VinUniversity undergraduate. I’ve pitched clean water projects to sponsors in Vietnam, sold souvenirs for charity in France and researched how private businesses contribute to Vietnam’s economy.</p>
             <div className="hero-actions">
               <a className="button" href="#projects">Explore my work <FiArrowDown aria-hidden="true" /></a>
-              <a className="text-link" href="#journal">Read my research <FiArrowUpRight aria-hidden="true" /></a>
+              <a className="text-link" href={import.meta.env.BASE_URL + "Thai_Minh_Ngoc_CV.pdf"} download>Download CV (PDF) <FiArrowDown aria-hidden="true" /></a>
             </div>
           </div>
           <div className="portrait-frame">
@@ -48,11 +48,12 @@ function App() {
           <div className="wrap about-grid">
             <div>
               <h2 id="about-title">About me</h2>
-              <p>At Singapore International School I studied AS Level and IGCSE subjects including business, sociology, and science. I placed in the top 5% of my cohort in AS Level Business and Sociology, IGCSE Business, and IGCSE Coordinated Science. In September 2025, I joined the Academy of Finance’s Tax and Customs Club as part of its 13th cohort.</p>
+              <p>I started my undergraduate studies at VinUniversity’s College of Arts and Sciences in 2026. At Singapore International School, I ranked at the top of my cohort in Business and earned an A in Sociology and a B in Economics.</p>
+              <p>At VinUniversity, I want to help students organise events that bring classmates together and raise money for local causes.</p>
             </div>
             <dl className="metrics">
-              <div><dt>Households supported by ECOVISION</dt><dd>70</dd></div>
-              <div><dt>Raised by the Toucher Arts team</dt><dd>VND 110M</dd></div>
+              <div><dt>Raised for clean water with FreshFlow</dt><dd>VND 45M</dd></div>
+              <div><dt>Net profit for charity at the Christmas Fair</dt><dd>VND 7M</dd></div>
             </dl>
           </div>
         </section>
@@ -108,15 +109,27 @@ function App() {
         <section className="wrap section experience-grid" id="experience" aria-labelledby="experience-title">
           <div>
             <h2 id="experience-title">Experience</h2>
+            <div className="skills">
+              <h3>Skills and languages</h3>
+              <p>Sponsorship proposals, partnership development, negotiation, team leadership and event planning.</p>
+              <p><strong>Tools</strong> · Microsoft Excel, Google Sheets and Canva</p>
+              <p><strong>IELTS</strong> · 7.5 overall, 8.5 in Listening</p>
+            </div>
           </div>
           <div className="experience-list">
-            {internships.map((job) => (
+            {workExperience.map((job) => (
               <article className="experience-entry" key={job.company}>
+                <p className="entry-meta">{job.period}</p>
                 <h3>{job.company}</h3>
                 <p className="entry-role">{job.title}</p>
                 {job.description.map((item) => <p key={item}>{item}</p>)}
               </article>
             ))}
+            <article className="experience-entry">
+              <time className="entry-meta" dateTime="2025-09">September 2025</time>
+              <h3>Academy of Finance</h3>
+              <p className="entry-role">Tax and Customs Club · 13th cohort</p>
+            </article>
             <article className="experience-entry">
               <time className="entry-meta" dateTime="2024">2024</time>
               <h3>Outward Bound Vietnam</h3>
@@ -128,12 +141,6 @@ function App() {
               <h3>Cultural Exchange Workshop on Brazil</h3>
               <p className="entry-role">Speaker</p>
               <p>Presented Brazilian culture to up to 300 participants online.</p>
-            </article>
-            <article className="experience-entry">
-              <p className="entry-meta">2023–2025</p>
-              <h3>Singapore International School Christmas Fair</h3>
-              <p className="entry-role">Event planner and booth lead</p>
-              <p>Led a booth that generated about VND 7 million in sales for charity.</p>
             </article>
           </div>
         </section>

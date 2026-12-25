@@ -141,7 +141,10 @@ h3 { font-size: clamp(1.45rem, 1.8vw, 1.75rem); letter-spacing: -.025em; }
 .metrics dd { color: var(--wine); font: clamp(1.55rem, 3.2vw, 2.9rem)/1.2 var(--serif); white-space: nowrap; }
 
 .section { padding-block: clamp(3rem, 7vw, 6rem); }
-.project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin-top: 2rem; }
+.about-grid p + p, .skills p { margin-top: .85rem; }
+.skills { margin-top: 2rem; color: var(--muted); max-width: 26rem; }
+.skills h3 { color: var(--ink); }
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: 2rem; }
 .project-card { overflow: hidden; border: 1px solid var(--line); border-radius: .5rem; background: var(--surface); }
 .project-card img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .project-copy { padding: 1.35rem; }
@@ -161,13 +164,13 @@ h3 { font-size: clamp(1.45rem, 1.8vw, 1.75rem); letter-spacing: -.025em; }
 .publication-details div { display: grid; grid-template-columns: 7.2rem 1fr; gap: .5rem; }
 .publication-details dt { font-weight: 700; }
 .publication-details dd { color: var(--muted); }
-.experience-entry time { display: inline-block; margin-bottom: .4rem; }
+.experience-entry .entry-meta { display: inline-block; margin-bottom: .4rem; }
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner p { font: 1.25rem var(--serif); }
 
 @media (max-width: 830px) {
   .wrap { width: min(72rem, calc(100% - 3rem)); }
-  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about-grid { grid-template-columns: 1fr; }
   .hero { gap: 2rem; }
   .header-inner { gap: 1rem; }
 }

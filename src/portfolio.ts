@@ -1,3 +1,4 @@
+import fair from "./assets/fair.webp";
 import craft from "./assets/craft.webp";
 import festival from "./assets/festival.webp";
 import water from "./assets/water.webp";
@@ -14,11 +15,11 @@ export const navigation: NavigationItem[] = [
 export const projects = [
   {
     title: "Toucher Arts",
-    role: "Sales lead and performer",
-    date: "June–July 2025",
+    role: "Sales and event volunteer",
+    date: "2024–2025",
     image: festival,
     alt: "Performers onstage during a Vietnamese cultural showcase",
-    description: "Led charity-market sales and performed in the sold-out Vibrant Vietnam showcase in Lorient, France. The project raised VND 110 million through workshops and souvenir sales.",
+    description: "I spoke with more than 200 visitors a day about Vietnamese culture at charity markets in France. I arranged the displays and adjusted prices as demand changed. Our team raised VND 110 million through workshops and souvenir sales.",
     link: {
       label: "Festival coverage",
       href: "https://en.nhandan.vn/festival-celebrates-vietnamese-cultural-allure-in-france-post150243.html",
@@ -26,11 +27,19 @@ export const projects = [
   },
   {
     title: "ECOVISION",
-    role: "FreshFlow project member",
-    date: "2024",
+    role: "FreshFlow · External relations and finance officer",
+    date: "2023–2024",
     image: water,
     alt: "FreshFlow volunteers delivering ceramic water purification systems",
-    description: "Helped deliver a four-month initiative that raised VND 45 million and supplied ceramic water purification systems to 70 households in Thanh Hoa, Vietnam.",
+    description: "I wrote sponsorship proposals for a clean water campaign and tracked funding and expenses. We raised VND 45 million and brought ceramic water filters to 70 households in Thanh Hoa.",
+  },
+  {
+    title: "School Christmas Fair",
+    role: "Event lead and coordinator",
+    date: "2024–2025",
+    image: fair,
+    alt: "Students at the Singapore International School Christmas Fair booth",
+    description: "My classmates and I pooled VND 100,000 each to open a charity booth. I led the planning, managed the budget and organised sales of ice cream floats and s’mores. We earned VND 7 million in net profit for charity.",
   },
   {
     title: "The Hands That Keep Traditions Alive",
@@ -64,25 +73,27 @@ export const publications = [
     publication: "Faculty of Taxation and Customs, p. 10",
     month: "November 2025",
     dateTime: "2025-11",
-    role: "Co-author",
-    description: "Co-authored a conference paper examining the contribution of Vietnam’s private sector to the country’s economic development.",
+    role: "Co-author and student researcher",
+    description: "At the Academy of Finance, I studied how private companies such as Vingroup contribute to Vietnam’s economy and government revenue. I presented our findings to academic panels and faculty during the 2025–2026 research project.",
   },
 ];
 
-export const internships: Omit<ExperienceEntry, "period">[] = [
+export const workExperience: ExperienceEntry[] = [
   {
     company: "Square Habitat",
-    title: "Real estate intern · France",
-    description: ["Analysed market trends and valued residential properties. Led a five-person intern team in measurements and documentation for more than 12 properties."],
+    title: "Real estate intern and team lead · Nantes, France",
+    period: "June 2025",
+    description: [
+      "I led a team of five interns in analysing the housing market and presented property proposals to senior management.",
+      "I visited more than 12 properties to assess their condition and value, then advised buyers and sellers on pricing.",
+    ],
   },
   {
-    company: "B. Braun Vietnam",
-    title: "Finance intern",
-    description: ["Verified invoices and assisted with accounts payable, accounts receivable, and payment workflows."],
-  },
-  {
-    company: "Sheraton",
-    title: "Pastry kitchen intern",
-    description: ["Assisted with dessert production, plating, and seasonal displays for hotel events."],
+    company: "FreshFlow",
+    title: "External relations and finance officer",
+    period: "2023–2024",
+    description: [
+      "I tailored each proposal to a potential sponsor’s priorities and tracked the project budget, funding prospects and expenses in spreadsheets.",
+    ],
   },
 ];
