@@ -62,7 +62,7 @@ const portfolio = {
       items: [
         ["VinUniversity", "College of Arts and Sciences · 2026–present", "I’m a full-time undergraduate interested in bringing students together through cultural exchange and fundraising for local causes."],
         ["Square Habitat", "Real estate intern and team lead · Nantes, France · June 2025", "I led five interns in analysing the local housing market. We visited more than 12 properties, took measurements and assessed their condition. I presented proposals to senior management and advised buyers and sellers on pricing."],
-        ["Singapore International School", "A Level programme · 2025", "I studied Business, Sociology and Economics. I ranked at the top of my Business cohort and earned an A in Sociology and a B in Economics."]
+        ["Singapore International School", "A Level programme · 2025", "I studied Business, Sociology and Economics."]
       ],
       stats: [["7.5", "IELTS overall"], ["8.5", "IELTS Listening"]],
       lists: [["Partnerships", "Sponsor outreach, proposal writing and negotiation"], ["Event planning", "Team coordination, budget tracking and booth management"], ["Tools", "Microsoft Excel, Google Sheets and Canva"]]
